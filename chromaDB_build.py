@@ -23,7 +23,7 @@ from pathlib import Path
 # =========================
 # 설정
 # =========================
-DEFAULT_DB = "C:\\Users\\ghkd4\\OneDrive\\바탕 화면\\mychroma"
+DEFAULT_DB = "./mychroma"
 COLLECTION_NAME = "HYWU-RuleDocuments"
 EMBED_MODEL_NAME = "jhgan/ko-sroberta-multitask"
 MAX_LENGTH = 512

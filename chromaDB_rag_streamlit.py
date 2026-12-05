@@ -19,7 +19,7 @@ SYSTEM_PROMPT = (
 # 0) 설정
 # =========================
 EMBED_MODEL_NAME = "jhgan/ko-sroberta-multitask"
-PERSIST_DIR      = "C:\\Users\\ghkd4\\OneDrive\\바탕 화면\\mychroma"  # chromadb PersistentClient 경로
+PERSIST_DIR      = "./mychroma"  # chromadb PersistentClient 경로
 COLLECTION_NAME  = "HYWU-RuleDocuments"     # 기존 컬렉션 이름
 TOP_K            = 3
 
